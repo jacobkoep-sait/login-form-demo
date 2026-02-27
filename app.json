@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "forms-demos",
-    "slug": "forms-demos",
+    "name": "login-form-demo",
+    "slug": "login-form-demo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
